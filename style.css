@@ -82,7 +82,7 @@ li strong {
     color: #ffffff;
 }
 
-/* Nova Caixa de Oferta */
+/* Nova Caixa de Oferta com regra de destaque atualizada */
 .caixa-oferta {
     background-color: var(--cor-botao);
     color: #ffffff;
@@ -90,6 +90,11 @@ li strong {
     border-radius: 15px;
     margin: 40px 0;
     box-shadow: 0 10px 20px rgba(39, 174, 96, 0.2);
+}
+
+.caixa-oferta strong {
+    font-size: 1.2em;
+    text-decoration: underline;
 }
 
 .chamada {
