@@ -19,9 +19,17 @@ body {
 
 /* O "caixote" central que guarda todo o site */
 .container {
-    max-width: 800px; /* Impede que o texto fique demasiado largo em ecrãs grandes */
+    max-width: 800px;
     padding: 50px 20px;
     text-align: center;
+}
+
+/* Elementos de Imagem */
+img {
+    display: block;
+    margin: 0 auto 30px auto;
+    max-width: 100%;
+    border-radius: 10px;
 }
 
 h1 {
@@ -48,7 +56,7 @@ h2 {
     background-color: #1e1e1e;
     padding: 30px 40px;
     border-radius: 15px;
-    text-align: left; /* Alinha a lista à esquerda para facilitar a leitura */
+    text-align: left;
     margin-bottom: 40px;
     border: 1px solid #333;
     box-shadow: 0 10px 30px rgba(0,0,0,0.5);
@@ -61,7 +69,7 @@ h2 {
 }
 
 ul {
-    list-style-type: none; /* Remove as bolinhas padrão da lista */
+    list-style-type: none;
     padding: 0;
 }
 
@@ -72,6 +80,16 @@ li {
 
 li strong {
     color: #ffffff;
+}
+
+/* Nova Caixa de Oferta */
+.caixa-oferta {
+    background-color: var(--cor-botao);
+    color: #ffffff;
+    padding: 25px;
+    border-radius: 15px;
+    margin: 40px 0;
+    box-shadow: 0 10px 20px rgba(39, 174, 96, 0.2);
 }
 
 .chamada {
@@ -85,19 +103,18 @@ li strong {
     display: inline-block;
     background-color: var(--cor-botao);
     color: #ffffff;
-    text-decoration: none; /* Tira o sublinhado padrão dos links */
+    text-decoration: none;
     padding: 20px 40px;
     font-size: 1.2em;
     font-weight: bold;
     border-radius: 50px;
     transition: all 0.3s ease;
-    box-shadow: 0 8px 20px rgba(39, 174, 96, 0.3); /* Brilho verde em redor */
+    box-shadow: 0 8px 20px rgba(39, 174, 96, 0.3);
 }
 
-/* Efeito ao passar o rato (Mouse hover) */
 .botao-comprar:hover {
     background-color: var(--cor-botao-hover);
-    transform: translateY(-5px); /* Faz o botão dar um saltinho para cima */
+    transform: translateY(-5px);
     box-shadow: 0 12px 25px rgba(39, 174, 96, 0.5);
 }
 
@@ -105,4 +122,13 @@ li strong {
     font-size: 0.9em;
     color: #777;
     margin-top: 15px;
+}
+
+/* Nova Seção de Depoimento */
+.secao-depoimento {
+    margin-top: 60px;
+    padding: 20px;
+    border-top: 1px solid #333;
+    font-style: italic;
+    color: #aaaaaa;
 }
